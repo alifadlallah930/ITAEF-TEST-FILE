@@ -1,0 +1,1167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--Capella_Version_5.2.0-->
+<org.polarsys.capella.core.data.capellamodeller:Project xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:libraries="http://www.polarsys.org/capella/common/libraries/5.0.0"
+    xmlns:org.polarsys.capella.core.data.capellacommon="http://www.polarsys.org/capella/core/common/5.0.0"
+    xmlns:org.polarsys.capella.core.data.capellacore="http://www.polarsys.org/capella/core/core/5.0.0"
+    xmlns:org.polarsys.capella.core.data.capellamodeller="http://www.polarsys.org/capella/core/modeller/5.0.0"
+    xmlns:org.polarsys.capella.core.data.cs="http://www.polarsys.org/capella/core/cs/5.0.0"
+    xmlns:org.polarsys.capella.core.data.ctx="http://www.polarsys.org/capella/core/ctx/5.0.0"
+    xmlns:org.polarsys.capella.core.data.epbs="http://www.polarsys.org/capella/core/epbs/5.0.0"
+    xmlns:org.polarsys.capella.core.data.fa="http://www.polarsys.org/capella/core/fa/5.0.0"
+    xmlns:org.polarsys.capella.core.data.information="http://www.polarsys.org/capella/core/information/5.0.0"
+    xmlns:org.polarsys.capella.core.data.information.datatype="http://www.polarsys.org/capella/core/information/datatype/5.0.0"
+    xmlns:org.polarsys.capella.core.data.information.datavalue="http://www.polarsys.org/capella/core/information/datavalue/5.0.0"
+    xmlns:org.polarsys.capella.core.data.la="http://www.polarsys.org/capella/core/la/5.0.0"
+    xmlns:org.polarsys.capella.core.data.oa="http://www.polarsys.org/capella/core/oa/5.0.0"
+    xmlns:org.polarsys.capella.core.data.pa="http://www.polarsys.org/capella/core/pa/5.0.0"
+    id="74c7c019-3b59-41ef-970d-8432b2fabed1"
+    name="IT_AEF">
+  <ownedExtensions xsi:type="libraries:ModelInformation" id="d6b502c8-f40e-49c5-bf2d-1aea47dff4f5"/>
+  <ownedEnumerationPropertyTypes xsi:type="org.polarsys.capella.core.data.capellacore:EnumerationPropertyType"
+      id="5cee0c40-ae4e-4394-bb93-3c59a77be597" name="ProgressStatus">
+    <ownedLiterals xsi:type="org.polarsys.capella.core.data.capellacore:EnumerationPropertyLiteral"
+        id="a3ffe3b2-3d0a-4436-82c4-6a0c96b44d98" name="DRAFT"/>
+    <ownedLiterals xsi:type="org.polarsys.capella.core.data.capellacore:EnumerationPropertyLiteral"
+        id="5206504e-75a6-462f-afb4-6b94e34c5381" name="TO_BE_REVIEWED"/>
+    <ownedLiterals xsi:type="org.polarsys.capella.core.data.capellacore:EnumerationPropertyLiteral"
+        id="9d82ef3d-168e-420e-838d-d042c872a71f" name="TO_BE_DISCUSSED"/>
+    <ownedLiterals xsi:type="org.polarsys.capella.core.data.capellacore:EnumerationPropertyLiteral"
+        id="ef0c7b04-49bf-46ca-901e-33f9154610e9" name="REWORK_NECESSARY"/>
+    <ownedLiterals xsi:type="org.polarsys.capella.core.data.capellacore:EnumerationPropertyLiteral"
+        id="63dcd96d-5628-4c30-a9f8-11a48b28ecd5" name="UNDER_REWORK"/>
+    <ownedLiterals xsi:type="org.polarsys.capella.core.data.capellacore:EnumerationPropertyLiteral"
+        id="bd372e63-87a0-4899-a466-39638f97884e" name="REVIEWED_OK"/>
+  </ownedEnumerationPropertyTypes>
+  <keyValuePairs xsi:type="org.polarsys.capella.core.data.capellacore:KeyValue" id="f30ba644-7b9c-4a6e-a005-c3092d2f4ab4"
+      key="projectApproach" value="SingletonComponents"/>
+  <ownedModelRoots xsi:type="org.polarsys.capella.core.data.capellamodeller:SystemEngineering"
+      id="2d08ed8a-41fa-4202-801f-f926aea5aa76" name="IT_AEF">
+    <ownedArchitectures xsi:type="org.polarsys.capella.core.data.oa:OperationalAnalysis"
+        id="ce94ebda-85a7-4c58-aa71-0edb48944430" name="Operational Analysis">
+      <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.oa:OperationalActivityPkg"
+          id="cf9bd999-8656-44ab-a220-e0fc1fcc5ccf" name="Operational Activities">
+        <ownedOperationalActivities xsi:type="org.polarsys.capella.core.data.oa:OperationalActivity"
+            id="c534fc04-33fe-4a90-83b2-705c99ff0377" name="Root Operational Activity"/>
+      </ownedFunctionPkg>
+      <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.oa:OperationalCapabilityPkg"
+          id="6edc4243-e304-4e46-90cf-9b9abfc1099e" name="Operational Capabilities"/>
+      <ownedInterfacePkg xsi:type="org.polarsys.capella.core.data.cs:InterfacePkg"
+          id="53416608-d73b-4ac5-a871-19a0fca1f573" name="Interfaces"/>
+      <ownedDataPkg xsi:type="org.polarsys.capella.core.data.information:DataPkg"
+          id="d1ae483d-655e-46c4-9164-7943a613f7ca" name="Data"/>
+      <ownedRolePkg xsi:type="org.polarsys.capella.core.data.oa:RolePkg" id="f9fe4528-6532-409c-8cc9-e5a7c1d00a41"
+          name="Roles"/>
+      <ownedEntityPkg xsi:type="org.polarsys.capella.core.data.oa:EntityPkg" id="a95dfca3-b119-4e01-83f0-1a16476cf849"
+          name="Operational Entities"/>
+    </ownedArchitectures>
+    <ownedArchitectures xsi:type="org.polarsys.capella.core.data.ctx:SystemAnalysis"
+        id="09baff62-24f3-4a3c-8437-64ab21d54670" name="System Analysis">
+      <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemFunctionPkg"
+          id="aa3f9d18-b0da-4c86-b836-132ea5da9c3e" name="System Functions">
+        <ownedSystemFunctions xsi:type="org.polarsys.capella.core.data.ctx:SystemFunction"
+            id="3b0f9604-e1db-45fc-99e2-d367834cc129" name="Root System Function">
+          <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
+              id="e98cb393-ca35-488a-b7f9-1b63e4fafe99" targetElement="#c534fc04-33fe-4a90-83b2-705c99ff0377"
+              sourceElement="#3b0f9604-e1db-45fc-99e2-d367834cc129"/>
+        </ownedSystemFunctions>
+      </ownedFunctionPkg>
+      <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.ctx:CapabilityPkg"
+          id="e3944901-4bfc-40f1-b0bc-af57750768ee" name="Capabilities"/>
+      <ownedInterfacePkg xsi:type="org.polarsys.capella.core.data.cs:InterfacePkg"
+          id="4cfb6192-fe9a-49ed-bc5e-db53828e0af4" name="Interfaces"/>
+      <ownedDataPkg xsi:type="org.polarsys.capella.core.data.information:DataPkg"
+          id="697a9949-51cc-4879-b5ff-5df1a622864e" name="Data">
+        <ownedDataPkgs xsi:type="org.polarsys.capella.core.data.information:DataPkg"
+            id="4a7e00f8-5247-4373-a289-c23843d14041" name="Predefined Types">
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:BooleanType"
+              id="7a188b77-8fd4-4ea9-8851-75253cebfbed" name="Boolean" visibility="PUBLIC">
+            <ownedLiterals xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralBooleanValue"
+                id="978b36c5-a73a-471e-bf84-a7fe3e11dc8d" name="True" abstractType="#7a188b77-8fd4-4ea9-8851-75253cebfbed"
+                value="true"/>
+            <ownedLiterals xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralBooleanValue"
+                id="fe6f108b-c7aa-477c-8213-ac5b21b9ed85" name="False" abstractType="#7a188b77-8fd4-4ea9-8851-75253cebfbed"/>
+          </ownedDataTypes>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="4662a49f-4231-47a1-b68f-9540428d196c" name="Byte" visibility="PUBLIC">
+            <ownedMinValue xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="e6f7e289-486f-4c04-9ad8-6c11437fc20b" name="" abstractType="#4662a49f-4231-47a1-b68f-9540428d196c"
+                value="0"/>
+            <ownedMaxValue xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="1ddefe3c-6660-4808-9a3e-6514ea42e05f" name="" abstractType="#4662a49f-4231-47a1-b68f-9540428d196c"
+                value="255"/>
+          </ownedDataTypes>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:StringType"
+              id="2c1e0c0c-1113-4f9e-b3db-07ffb4377a4f" name="Char" visibility="PUBLIC">
+            <ownedMinLength xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="cc42519f-f294-468b-b1af-41f04c391a79" name="" abstractType="#ea2792ee-7d40-44f4-a29b-e164b8dca783"
+                value="1"/>
+            <ownedMaxLength xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="1a924b02-9a18-4190-8244-0beefa187638" name="" abstractType="#ea2792ee-7d40-44f4-a29b-e164b8dca783"
+                value="1"/>
+          </ownedDataTypes>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="56536a3f-caee-4a89-981e-7affa10755d1" name="Double" discrete="false"
+              visibility="PUBLIC" kind="FLOAT"/>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="31d0b323-9b92-44ac-9663-acfb9480b911" name="Float" discrete="false"
+              visibility="PUBLIC" kind="FLOAT"/>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="e030a93f-a331-4f6d-8bd6-f1a446dedf63" name="Hexadecimal" visibility="PUBLIC">
+            <ownedMinValue xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="0d5d1e06-07a4-4190-ad5b-f6dcb821c71f" name="" abstractType="#e030a93f-a331-4f6d-8bd6-f1a446dedf63"
+                value="0"/>
+            <ownedMaxValue xsi:type="org.polarsys.capella.core.data.information.datavalue:BinaryExpression"
+                id="95857c5c-2963-44bc-bbe9-86c3bbda47e5" abstractType="#e030a93f-a331-4f6d-8bd6-f1a446dedf63"
+                operator="SUB">
+              <ownedLeftOperand xsi:type="org.polarsys.capella.core.data.information.datavalue:BinaryExpression"
+                  id="74a69464-fede-428a-a77e-93de86233696" operator="POW">
+                <ownedLeftOperand xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                    id="da8b7b96-defe-49a3-a240-a5b1722cfe1d" value="2"/>
+                <ownedRightOperand xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                    id="3262c8e9-0c44-4100-83ad-e117635f45d7" value="64"/>
+              </ownedLeftOperand>
+              <ownedRightOperand xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                  id="5c6011d3-f66d-4b6f-af4b-062dde3b70a8" value="1"/>
+            </ownedMaxValue>
+          </ownedDataTypes>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="c3161f3f-5619-4ca6-aaeb-a671404adeb5" name="Integer" visibility="PUBLIC"/>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="e96fd82c-614a-4dd6-a8bd-ca3f6990ca8c" name="Long" visibility="PUBLIC"/>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="bb0a8eb2-8b26-4c79-8e91-af159a70db64" name="LongLong" visibility="PUBLIC"/>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="16da791c-37c5-41c6-8f47-dd04d3b3ee6f" name="Short" visibility="PUBLIC"/>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:StringType"
+              id="fab91ba1-d5ba-495f-b4fb-332f9ad7ad00" name="String" visibility="PUBLIC"/>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="30acc0d9-a1cc-4cf2-89d5-93614a905659" name="UnsignedInteger" maxInclusive="false"
+              visibility="PUBLIC">
+            <ownedMinValue xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="653ce302-8c25-4261-b5eb-91cc2a6315ad" name="" abstractType="#30acc0d9-a1cc-4cf2-89d5-93614a905659"
+                value="0"/>
+          </ownedDataTypes>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="ea2792ee-7d40-44f4-a29b-e164b8dca783" name="UnsignedShort" maxInclusive="false"
+              visibility="PUBLIC">
+            <ownedMinValue xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="d3b1ea3f-8997-4061-8510-aed405121a90" name="" abstractType="#ea2792ee-7d40-44f4-a29b-e164b8dca783"
+                value="0"/>
+          </ownedDataTypes>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="23dba663-9847-455d-ac55-f4d6fd48fd18" name="UnsignedLong" maxInclusive="false"
+              visibility="PUBLIC">
+            <ownedMinValue xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="210dcda9-db94-4ed0-ba62-767fe53bd28b" name="" abstractType="#23dba663-9847-455d-ac55-f4d6fd48fd18"
+                value="0"/>
+          </ownedDataTypes>
+          <ownedDataTypes xsi:type="org.polarsys.capella.core.data.information.datatype:NumericType"
+              id="56d23419-d3cd-46a2-a053-6360d132b6e5" name="UnsignedLongLong" maxInclusive="false"
+              visibility="PUBLIC">
+            <ownedMinValue xsi:type="org.polarsys.capella.core.data.information.datavalue:LiteralNumericValue"
+                id="c06fc70f-4dc0-4537-9335-b6b7a8a8d02f" name="" abstractType="#56d23419-d3cd-46a2-a053-6360d132b6e5"
+                value="0"/>
+          </ownedDataTypes>
+        </ownedDataPkgs>
+      </ownedDataPkg>
+      <ownedSystemComponentPkg xsi:type="org.polarsys.capella.core.data.ctx:SystemComponentPkg"
+          id="fd4f57af-583f-4438-bd55-305fbd5362d5" name="Structure">
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="3dcc5fe6-3832-4015-ba7d-33ce67be34e4"
+            name="System" abstractType="#4a41e270-81ce-4228-9c83-e29c98fcfe9a"/>
+        <ownedSystemComponents xsi:type="org.polarsys.capella.core.data.ctx:SystemComponent"
+            id="4a41e270-81ce-4228-9c83-e29c98fcfe9a" name="System">
+          <ownedStateMachines xsi:type="org.polarsys.capella.core.data.capellacommon:StateMachine"
+              id="820a4b68-f07c-428f-bddd-eed37a311199" name="System State Machine">
+            <ownedRegions xsi:type="org.polarsys.capella.core.data.capellacommon:Region"
+                id="0216df4f-c433-499d-bb5c-bf3bd9092d01" name="Default Region"/>
+          </ownedStateMachines>
+        </ownedSystemComponents>
+      </ownedSystemComponentPkg>
+      <ownedMissionPkg xsi:type="org.polarsys.capella.core.data.ctx:MissionPkg" id="2abbf55c-bcfb-4662-8e2b-42d99d9bc902"
+          name="Missions"/>
+      <ownedOperationalAnalysisRealizations xsi:type="org.polarsys.capella.core.data.ctx:OperationalAnalysisRealization"
+          id="e478e130-1fdc-453b-bbb5-8b5742d540d4" targetElement="#ce94ebda-85a7-4c58-aa71-0edb48944430"
+          sourceElement="#09baff62-24f3-4a3c-8437-64ab21d54670"/>
+    </ownedArchitectures>
+    <ownedArchitectures xsi:type="org.polarsys.capella.core.data.la:LogicalArchitecture"
+        id="bbdcf3cc-15d6-4cca-b7d1-b169a17ebf17" name="Logical Architecture">
+      <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.la:LogicalFunctionPkg"
+          id="28314430-e79c-4edf-9940-102c3b2a5a7b" name="Logical Functions">
+        <ownedLogicalFunctions xsi:type="org.polarsys.capella.core.data.la:LogicalFunction"
+            id="020adc6b-d755-41a1-b120-38f396f25f15" name="Root Logical Function">
+          <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
+              id="4ee5d5c7-cafc-4f14-93a5-b673d5536c71" targetElement="#3b0f9604-e1db-45fc-99e2-d367834cc129"
+              sourceElement="#020adc6b-d755-41a1-b120-38f396f25f15"/>
+        </ownedLogicalFunctions>
+      </ownedFunctionPkg>
+      <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.la:CapabilityRealizationPkg"
+          id="f2a13a25-f890-459a-bd74-ea81afa8c5cc" name="Capabilities"/>
+      <ownedInterfacePkg xsi:type="org.polarsys.capella.core.data.cs:InterfacePkg"
+          id="b592adc6-954e-467a-95bd-e826af4be8ff" name="Interfaces"/>
+      <ownedDataPkg xsi:type="org.polarsys.capella.core.data.information:DataPkg"
+          id="64537aff-0df7-4191-864d-c57f11b6644d" name="Data"/>
+      <ownedLogicalComponentPkg xsi:type="org.polarsys.capella.core.data.la:LogicalComponentPkg"
+          id="9e9d1de6-b3cd-455a-b0d0-5ad5a6e077a9" name="Structure">
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="4c837436-f376-47bd-bf96-3dee1ee829cd"
+            name="Logical System" abstractType="#5b91d789-d0e1-41ce-b072-4870f5d0ab69"/>
+        <ownedLogicalComponents xsi:type="org.polarsys.capella.core.data.la:LogicalComponent"
+            id="5b91d789-d0e1-41ce-b072-4870f5d0ab69" name="Logical System">
+          <ownedComponentRealizations xsi:type="org.polarsys.capella.core.data.cs:ComponentRealization"
+              id="78f0888b-1d66-41c5-9420-fd7008260934" targetElement="#4a41e270-81ce-4228-9c83-e29c98fcfe9a"
+              sourceElement="#5b91d789-d0e1-41ce-b072-4870f5d0ab69"/>
+        </ownedLogicalComponents>
+      </ownedLogicalComponentPkg>
+      <ownedSystemAnalysisRealizations xsi:type="org.polarsys.capella.core.data.la:SystemAnalysisRealization"
+          id="dac6d364-1100-4c57-9544-e9d9a06a59bf" targetElement="#09baff62-24f3-4a3c-8437-64ab21d54670"
+          sourceElement="#bbdcf3cc-15d6-4cca-b7d1-b169a17ebf17"/>
+    </ownedArchitectures>
+    <ownedArchitectures xsi:type="org.polarsys.capella.core.data.pa:PhysicalArchitecture"
+        id="594b1104-9e34-478b-9dfc-7f3dafdedef7" name="Physical Architecture">
+      <ownedFunctionPkg xsi:type="org.polarsys.capella.core.data.pa:PhysicalFunctionPkg"
+          id="e679002c-7282-4de8-8f2a-27c4f6d45316" name="Physical Functions">
+        <ownedPhysicalFunctions xsi:type="org.polarsys.capella.core.data.pa:PhysicalFunction"
+            id="6ebda9af-bde1-4055-b4c3-7fddea17b2bc" name="Root Physical Function">
+          <ownedFunctionRealizations xsi:type="org.polarsys.capella.core.data.fa:FunctionRealization"
+              id="10a10dbb-8311-4935-afcb-e8ffa1851c2d" targetElement="#020adc6b-d755-41a1-b120-38f396f25f15"
+              sourceElement="#6ebda9af-bde1-4055-b4c3-7fddea17b2bc"/>
+        </ownedPhysicalFunctions>
+      </ownedFunctionPkg>
+      <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.la:CapabilityRealizationPkg"
+          id="c92096d6-e95d-4102-9868-8e22c9531492" name="Capabilities"/>
+      <ownedInterfacePkg xsi:type="org.polarsys.capella.core.data.cs:InterfacePkg"
+          id="3e07689e-264d-43b1-adc4-8329dfceb99a" name="Interfaces"/>
+      <ownedDataPkg xsi:type="org.polarsys.capella.core.data.information:DataPkg"
+          id="df14d4d9-ae51-4144-b246-65f5d1b57866" name="Data"/>
+      <ownedPhysicalComponentPkg xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponentPkg"
+          id="966f0e81-621b-4fb5-9f83-ad7104598858" name="Structure">
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="dce78b84-08a1-461b-8881-d6538673cbb2"
+            name="Physical System" abstractType="#b5cecc80-f0da-4953-946b-f7b4ccf8437c"/>
+        <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+            id="b5cecc80-f0da-4953-946b-f7b4ccf8437c" name="Physical System">
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="5fe8ac4d-1d7a-43a2-8293-e324a4bd5c9b"
+              name="Site Boulogne Billancourt" abstractType="#fbc6b8ab-0c87-426b-ba4d-51e40dd2c38a"/>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="74824659-05e7-4e9b-88ae-314b31599fc5"
+              name="Site de voisins le Bretonneux" abstractType="#a9b6f389-d1e4-40b1-8d66-43b92de0321a"/>
+          <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="0fe18da6-ffb1-4d10-9a93-e8481f49ec93"
+              name="Site de Brest" abstractType="#40b5844f-1e56-49c8-9ed9-ffb2db5c1aef"/>
+          <ownedComponentRealizations xsi:type="org.polarsys.capella.core.data.cs:ComponentRealization"
+              id="81254647-2fb0-4b4b-93cb-81f46028b6ae" targetElement="#5b91d789-d0e1-41ce-b072-4870f5d0ab69"
+              sourceElement="#b5cecc80-f0da-4953-946b-f7b4ccf8437c"/>
+          <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+              id="fbc6b8ab-0c87-426b-ba4d-51e40dd2c38a" name="Site Boulogne Billancourt"
+              nature="BEHAVIOR">
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="bc73ad51-3449-4a8b-bff9-52a6a6e10ab3" name="C 3" source="#33c39614-bfc9-4aac-88e3-7dd07228a93d"
+                target="#5fe4baec-b49a-4f2c-b587-5914376dd0e7" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="e634d4bf-bd9c-4cf2-9a9f-134548d991df" name="C 4" source="#bbbc5745-9613-4673-9a60-1e821c07a235"
+                target="#fe5a28bb-a790-4397-883c-eb6d67e9bd37" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="edfc270f-e65e-4b13-ab37-9a9eac637030" name="C 6" source="#e381feef-381f-4336-8501-ebd6b70c5ef4"
+                target="#2ae92854-07c6-4d87-8f3a-5fc628a30cfd" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="35e20165-e418-450f-b71b-41b970abd8fc" name="C 15" source="#18c45b00-909c-4bb6-a62b-fd43e4acb41e"
+                target="#df5ee51a-def9-410e-b0bb-0388fa0e4057" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="e80d43a9-b8c0-4f01-b913-2f7db274549d" name="C 16" source="#71247ec0-a5d3-4f93-b0a9-02d446ab9349"
+                target="#3bdadf1e-5153-44e8-9eeb-44215f1cba6f" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="34344f1b-1a17-4121-8c8b-ae661f8ce149" name="C 17" source="#8d89c4bc-aba4-4c77-9e0e-b2fdbbe99f16"
+                target="#e82dbe0f-14ba-49d0-8cbd-f058305b5a71" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="ff6ae9e8-8886-4470-9c94-c263dbf7e84e" name="C 18" source="#03126c51-4459-455f-ab43-462734e96a2c"
+                target="#9f6da948-e4f0-4e7f-8484-367fc44170ff" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="50203bb7-7a89-4ed3-9339-bc5fff82ba34" name="C 20" source="#907e9dda-7fd6-4710-8123-1c33dbb1d58d"
+                target="#e8e25e6e-4c83-46a0-93b3-c28a07410445" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="ade176ad-d2eb-4d66-aebb-01a6fb6dffc0" name="C 12" source="#eb87b370-0d1d-4799-9319-96c555f09443"
+                target="#fc7c7406-160f-4d6a-9cdc-d7611a21f173" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="a26a609a-6935-48a3-a8ce-c5dc0af454d3" name="C 14" source="#b581f81c-7b59-4ebe-a849-4733987d9d27"
+                target="#f65a3be1-07fe-42a9-9d10-57d207a98e8d" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="fa77265e-fb73-46b6-bedb-9344e8e97c48" name="C 13" source="#6eac9b36-8d0b-4cd1-81ef-8298a523a326"
+                target="#0e618de0-ce79-4c68-8176-9530a2b083a2" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="a31cac57-42b6-4e10-97cd-e7318d5c7f4a" name="C 19" source="#d82ada24-d32b-4b91-b3a6-d3740b4323eb"
+                target="#02b222c4-be9a-457b-941d-ac55aaa7a394" kind="FLOW"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="82089038-3480-4de2-a7eb-a17dcbe6cd00"
+                name="Baie serveur" abstractType="#e3c88abd-9ca0-494e-9833-0ccfa516e10c"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="9aeadfa5-23f4-4838-b18c-e278f63c3bdb"
+                name="Copieur Canon " abstractType="#1be8cff8-836d-4831-a0b3-de4557773bcb"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="3f51c340-d4b9-4a0b-8959-bd4e4beecd80"
+                name="PC Sami" abstractType="#7b2b949a-849d-4311-839c-728acc18c1d8"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="3aad8fd6-cac3-4d97-a039-0a2f44f73f6a"
+                name="TV" abstractType="#d3f9b3aa-3448-4f13-a8e5-3921d92c87a7"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="46179565-8901-4725-a6e6-4f584589fe74"
+                name="Laptop Haissam" abstractType="#e71e6c64-c90b-4a0b-8e70-77ce665927f1"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="516ce508-b6b1-4170-a285-8458827043ba"
+                name="Tel 3 -Sami" abstractType="#b1e84aa1-5e31-4e90-9b0f-ce7f76750f18"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="d1bd50c9-9764-470a-8dc7-b121bb2d2dff"
+                name="Tel 4 - Haissam" abstractType="#2d93a535-5cdb-4637-87cd-20e94e8a2b31"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="200375bf-892e-4c6f-9298-bf97f4549787"
+                name="Switch Sami" abstractType="#84534d84-8a0b-422f-aa37-fb5bd5d41595"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="d1428ae7-7d5a-4fe0-8236-6c85e5ce44ca"
+                name="Bureau 1" abstractType="#ac1ec426-d36a-43b1-8921-28bda3751fe0"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="92ddb5ec-cc5f-4c49-a7a1-c4f366a88db3"
+                name="Bureau 2" abstractType="#e111de03-1ed5-431c-b731-ea31c2de8725"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="0da44ab3-48a8-497d-bbfe-c577a6af521e"
+                name="Laptop Tania" abstractType="#9933d198-ced5-4791-b3bc-864223006907"/>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="e3c88abd-9ca0-494e-9833-0ccfa516e10c" name="Baie serveur" nature="BEHAVIOR">
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="e32f96d6-3098-44cf-94d6-bf45edcbd993" name="C 1" source="#b50389fc-8a6f-4a1b-887d-044e839ead43"
+                  target="#0fe3aca1-0770-429f-9cb7-9faadedcefe9" kind="FLOW"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="89dddc25-d1ba-437d-9961-1311390ef7b8"
+                  name="Switch" abstractType="#a08b7895-f147-45a4-b6e1-7968e90977e4"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="a5d369d0-3e32-4eb7-a6b0-2cdb4c35d9a1"
+                  name="WIFI MODEM" abstractType="#38e941c5-9f52-4d74-b97c-fc3979a1a471"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="0da6a3eb-37d5-4a99-8555-9b08768e7e58"
+                  name="Panasonic Base Telephone (DECT)" abstractType="#091de62f-3758-4a2f-9361-0a50ccc7b017"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="3aafb5ab-172d-46d9-b4ce-eeb9019331bd"
+                  name="PC 4" abstractType="#acc9a3e1-311d-4450-9aed-8d18219b697e"/>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="a08b7895-f147-45a4-b6e1-7968e90977e4" summary="TP Link TL-SG1016"
+                  name="Switch" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="907e9dda-7fd6-4710-8123-1c33dbb1d58d" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="33c39614-bfc9-4aac-88e3-7dd07228a93d" name="CP 3" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="bbbc5745-9613-4673-9a60-1e821c07a235" name="CP 4" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="e381feef-381f-4336-8501-ebd6b70c5ef4" name="CP 5" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="d21b83f4-7b63-4a35-a063-2ab2f7cb1a90" name="CP 6" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="b50389fc-8a6f-4a1b-887d-044e839ead43" name="CP 7" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="18c45b00-909c-4bb6-a62b-fd43e4acb41e" name="CP 8" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="fc7c7406-160f-4d6a-9cdc-d7611a21f173" name="CP 9" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="0e618de0-ce79-4c68-8176-9530a2b083a2" name="CP 10" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="38e941c5-9f52-4d74-b97c-fc3979a1a471" name="WIFI MODEM" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="0fe3aca1-0770-429f-9cb7-9faadedcefe9" name="CP 6" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="091de62f-3758-4a2f-9361-0a50ccc7b017" summary="KX-T6P600" name="Panasonic Base Telephone (DECT)"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="3bdadf1e-5153-44e8-9eeb-44215f1cba6f" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="e82dbe0f-14ba-49d0-8cbd-f058305b5a71" name="CP 2" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="9f6da948-e4f0-4e7f-8484-367fc44170ff" name="CP 3" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="02b222c4-be9a-457b-941d-ac55aaa7a394" name="CP 5" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="acc9a3e1-311d-4450-9aed-8d18219b697e" name="PC 4" nature="BEHAVIOR"/>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="1be8cff8-836d-4831-a0b3-de4557773bcb" summary="PN 155245" name="Copieur Canon "
+                nature="BEHAVIOR">
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                  id="e8e25e6e-4c83-46a0-93b3-c28a07410445" name="CP 1" orientation="IN"
+                  kind="FLOW"/>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="7b2b949a-849d-4311-839c-728acc18c1d8" name="PC Sami" nature="BEHAVIOR">
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                  id="f65a3be1-07fe-42a9-9d10-57d207a98e8d" name="CP 1" orientation="IN"
+                  kind="FLOW"/>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="d3f9b3aa-3448-4f13-a8e5-3921d92c87a7" name="TV" nature="BEHAVIOR"/>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="e71e6c64-c90b-4a0b-8e70-77ce665927f1" name="Laptop Haissam" nature="BEHAVIOR"/>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="b1e84aa1-5e31-4e90-9b0f-ce7f76750f18" name="Tel 3 -Sami" nature="BEHAVIOR">
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                  id="03126c51-4459-455f-ab43-462734e96a2c" name="CP 1" orientation="OUT"
+                  kind="FLOW"/>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="2d93a535-5cdb-4637-87cd-20e94e8a2b31" name="Tel 4 - Haissam" nature="BEHAVIOR">
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                  id="d82ada24-d32b-4b91-b3a6-d3740b4323eb" name="CP 2" orientation="OUT"
+                  kind="FLOW"/>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="84534d84-8a0b-422f-aa37-fb5bd5d41595" name="Switch Sami" nature="BEHAVIOR">
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                  id="2ae92854-07c6-4d87-8f3a-5fc628a30cfd" name="CP 1" orientation="IN"
+                  kind="FLOW"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                  id="b581f81c-7b59-4ebe-a849-4733987d9d27" name="CP 2" orientation="OUT"
+                  kind="FLOW"/>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="ac1ec426-d36a-43b1-8921-28bda3751fe0" name="Bureau 1" nature="BEHAVIOR">
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="08484ce1-96ea-4e3e-9c37-ee3a1ecd2917" name="C 21" source="#a7825aa0-d032-4515-924d-ae38b893422d"
+                  target="#8bef76ce-84a1-4738-b11f-3059e6c0925a" kind="FLOW"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="6b003d5d-6c2a-416b-ab50-4430832c3801"
+                  name="Laptop Patricia" abstractType="#73f5fe24-fdf9-4656-9591-28677308d982"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="92bd8323-daa6-44a0-94a8-709b2fefd443"
+                  name="PC Lea" abstractType="#048b5187-c4ca-4f98-8994-a07fc458b1b7"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="d170c59e-ccd0-439c-b6d2-e888c889ee9e"
+                  name="Repetiteur Wifi" abstractType="#f2e31410-92cf-438d-9328-bff26ccc6a70"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="a8efcf2d-497a-40ae-ab1c-6147a4db0d6c"
+                  name="Dual Screen Patricia" abstractType="#1b926ada-c3f1-4964-87b5-a67b5798e8ff"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="a2938781-5451-4357-ab7e-b47ac0fdaca5"
+                  name="Tel 2 - Bureau Patricia" abstractType="#327ce3f3-0a2f-4b69-8061-8fbd7c0534cb"/>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="73f5fe24-fdf9-4656-9591-28677308d982" name="Laptop Patricia"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="a6305210-3aa3-4a35-9a5f-bd05f0c125fc" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="a7825aa0-d032-4515-924d-ae38b893422d" name="CP 2" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="5fe4baec-b49a-4f2c-b587-5914376dd0e7" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="048b5187-c4ca-4f98-8994-a07fc458b1b7" name="PC Lea" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="fe5a28bb-a790-4397-883c-eb6d67e9bd37" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="f2e31410-92cf-438d-9328-bff26ccc6a70" summary="Win 6 (Mdm Partricia bureau)"
+                  name="Repetiteur Wifi" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="eb87b370-0d1d-4799-9319-96c555f09443" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="1b926ada-c3f1-4964-87b5-a67b5798e8ff" name="Dual Screen Patricia"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="8bef76ce-84a1-4738-b11f-3059e6c0925a" name="CP 2" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="327ce3f3-0a2f-4b69-8061-8fbd7c0534cb" name="Tel 2 - Bureau Patricia"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="8d89c4bc-aba4-4c77-9e0e-b2fdbbe99f16" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="e111de03-1ed5-431c-b731-ea31c2de8725" name="Bureau 2" nature="BEHAVIOR">
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="5d5e51c5-1582-42b7-911d-a5a9f60ab93e" name="C 13" source="#a0f2b2a0-cb60-4020-8dbb-e57525479f76"
+                  target="#f57bf213-e26c-49b0-82cd-1c1c3e21b57b" kind="FLOW"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="9261df3b-f075-4f77-9ed0-45fc06e9269c"
+                  name="Tel 1 - Bureau Eddie" abstractType="#292b3b04-5952-40bd-9fa3-c69834b8d0c4"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="44deca73-e7d0-4e5c-a43b-3aface428682"
+                  name="Laptop Eddie" abstractType="#76cb892d-42b0-4073-889d-03b95f6472f8"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="4e1d3cfd-567f-4e57-8502-7a738e4163f6"
+                  name="Laptop Stephane" abstractType="#58c965d0-4607-4b39-b1de-5d5d57a466e4"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="05a49b10-c4b9-464a-9216-feed490c7512"
+                  name="Laptop Ali" abstractType="#87b3d5d5-e176-43a9-871c-e5cf299ef551"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="1c473479-dfcd-48e1-b585-2bf657d05a4e"
+                  name="Repetiteur Wifi (Repetor)" abstractType="#73b3e188-678e-465c-b76d-1ff1545f1e4a"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="f66f2200-efa7-4fc0-9c06-403fcaca799d"
+                  name="Copieur Hp laser Eddie" abstractType="#0a0d23ae-7172-491a-bb02-7a4b064ee135"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="fe45ecbd-9f8d-486f-b8e0-132d31258d28"
+                  name="Dual Screen Edie" abstractType="#a984a28f-d5ef-49b5-b687-78c333a897ef"/>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="292b3b04-5952-40bd-9fa3-c69834b8d0c4" name="Tel 1 - Bureau Eddie"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="71247ec0-a5d3-4f93-b0a9-02d446ab9349" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="76cb892d-42b0-4073-889d-03b95f6472f8" name="Laptop Eddie" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="a0f2b2a0-cb60-4020-8dbb-e57525479f76" name="CP 2" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="6eac9b36-8d0b-4cd1-81ef-8298a523a326" name="CP 3" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="58c965d0-4607-4b39-b1de-5d5d57a466e4" name="Laptop Stephane"
+                  nature="BEHAVIOR"/>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="87b3d5d5-e176-43a9-871c-e5cf299ef551" name="Laptop Ali" nature="BEHAVIOR"/>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="73b3e188-678e-465c-b76d-1ff1545f1e4a" summary="Win 6 (Mr Eddie bureau)"
+                  name="Repetiteur Wifi (Repetor)" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="df5ee51a-def9-410e-b0bb-0388fa0e4057" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="0a0d23ae-7172-491a-bb02-7a4b064ee135" summary="Hp Laser MFP 178 nw"
+                  name="Copieur Hp laser Eddie" nature="BEHAVIOR"/>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="a984a28f-d5ef-49b5-b687-78c333a897ef" name="Dual Screen Edie"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="d1c21288-5c72-4e7a-91e6-dc81939f54ad" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="f57bf213-e26c-49b0-82cd-1c1c3e21b57b" name="CP 2" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="9933d198-ced5-4791-b3bc-864223006907" name="Laptop Tania" nature="BEHAVIOR"/>
+          </ownedPhysicalComponents>
+          <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+              id="a9b6f389-d1e4-40b1-8d66-43b92de0321a" name="Site de voisins le Bretonneux"
+              nature="BEHAVIOR">
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="60dc565d-6691-4c01-adee-76d98f4809e3" name="C 1" source="#86859620-3e67-4bc5-9548-ecb676335c6d"
+                target="#21ff426a-1bcc-4524-a876-4d7bb1e0be4c" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="14ec336c-c1fa-47b8-8fba-1a7375aa6623" name="C 2" source="#e629a724-1b62-4ffa-934e-56d4f06110ea"
+                target="#16b4ea54-2695-4b41-9f7a-af7feb4df6ba" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="e6ad1ea1-fb32-4721-a91a-b6ad06eb41cb" name="C 3" source="#4f91aabf-71f3-4f36-b06a-e5025233f919"
+                target="#6b8f463e-7035-4b9b-8ffe-77c243373f98" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="e9626007-659e-4cf4-952c-f99e056d1ded" name="C 4" source="#642b8385-48a6-4e25-ae9b-e3e62e07f7d0"
+                target="#86676c83-a126-4014-bb44-1bf6d709862d" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="5bae81cb-fc52-408b-9895-9a4ec8c3409c" name="C 5" source="#cf6e271a-234d-4c7c-b191-e91aac8ee822"
+                target="#ff90e147-1796-4f8d-8518-db25d559f116" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="c5b439df-7c4a-462b-8c15-150395f87f78" name="C 6" source="#0dc6298b-ae85-4144-b34c-21bc7fb2c22c"
+                target="#b763cd20-2b5d-48e4-a060-7b103ef67bd4" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="c7bdeff8-6d20-4f02-b95d-29edc58d8428" name="C 7" source="#c1d3b543-f3c4-4d49-867f-3ccf0af6263e"
+                target="#46ea0ef5-5660-4222-846c-3ccd1ade9020" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="9d115c72-f41c-4268-8928-b5c40cc77d2a" name="C 8" source="#fadcc554-835f-4bd6-bdca-92fa826552f2"
+                target="#6808fffc-ed5d-4fbc-a366-bde0fe563d20" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="2101d24f-4e6b-498b-ae61-243b65a4c4a8" name="C 9" source="#6ca689b2-13d2-4007-ac3f-95bb2c424f5d"
+                target="#009d91b0-1749-47be-9248-df1f0f5a04ed" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="6b1f234c-d5b2-4af9-a9eb-8593d5c74b94" name="C 10" source="#6ac3f427-c63b-472a-a372-7f99a6f76e40"
+                target="#d7893f81-9248-4f2a-bfd5-66d350ddabf0" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="67dea81e-f5c4-430b-849e-dff97c029191" name="C 11" source="#95cca2c3-d6a0-498d-9d2a-7dd8548d1637"
+                target="#d8be059c-da4f-49e6-b2be-9d191222ab17" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="886a7a0e-8035-4c6d-9d99-f48ccd25b715" name="C 12" source="#2b7a7062-6e87-4812-b4b4-a6771b751fce"
+                target="#5da5c85e-12ae-4de8-bb04-7bb202148ad2" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="fd7ca8d1-7034-460c-b7e4-a14f17ebbd32" name="C 13" source="#1b566b41-ab47-416a-a987-b78c4b65e5a1"
+                target="#f049bf32-ef63-4939-80f1-58b242572ff0" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="1003c3a6-0c1c-43ce-9eb0-0f309cf2f354" name="C 14" source="#9778920e-3b10-4b66-8a56-5ce572571563"
+                target="#9707d793-4d06-4497-a4e4-a2cb7e66d327" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="3ddce87d-3605-4711-a3bd-9dad21181eb2" name="C 15" source="#b33ada66-b12c-4e88-b35a-e2f7d3fe8cc6"
+                target="#c4b52335-18ca-4f25-8b82-fd588239c399" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="4a567850-4ff8-4dc9-adae-c01b56fe09d6" name="C 16" source="#58c711a0-ff86-4a62-a51b-3f21bc91f5d6"
+                target="#46e867b9-7df1-42a5-8bb1-1968f559f887" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="b19f4410-1301-4721-a2f8-d399da05d6a6" name="C 17" source="#c4d8a06f-21e9-46e2-a779-26fe4596188a"
+                target="#46fa4270-e516-4496-aadc-f9c76fa9cf4c" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="8debfc1b-40e0-4b9c-9b58-3f3eb355bbf3" name="C 18" source="#333b3038-d7a4-4af0-a229-1014397a3611"
+                target="#a35da62d-4f58-4671-8934-df0d289eca19" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="e00c6f38-cb22-4f1c-afa2-a81d10fa07de" name="C 19" source="#e22a1904-e1a3-4a80-9269-491065a9f36a"
+                target="#898cafc6-9639-49a7-bc25-b75ceda66c26" kind="FLOW"/>
+            <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                id="6d3e352d-0c60-4d43-8489-ab1fbdc2b948" name="C 20" source="#a8c4a11f-cfa5-4839-b871-87fa06d0613a"
+                target="#f5c9eac3-14c0-4e28-9bf5-5d328f240bc3" kind="FLOW"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="a4b9787f-dbe0-40f7-926a-583e35b827d3"
+                name="Bureau Ambre" abstractType="#34c7641c-a434-4188-821b-a1696b68952b"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="9d4f8dcd-f771-4124-b83b-7e09e1f0770c"
+                name="Bureau Onyx" abstractType="#bf1bbebc-5bea-4eb2-b46b-3d3d0d2d9d70"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="38bb3ee9-2555-4aac-876f-887bf4c22de0"
+                name="Salle de reunion" abstractType="#585a3cc7-a977-4aa8-841e-7d8cd226ce74"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="feec2416-44a3-4a79-bb83-e0e7111de5d9"
+                name="Bureau Diamant" abstractType="#84c7ae8f-3399-4041-bb28-334217c88ff8"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="f3383299-2b40-4287-9733-a1926c7cfd39"
+                name="Bureau" abstractType="#3443b67d-74a3-423b-bb96-4e8940e22753"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="7f95d078-b294-4d3e-9645-3f07db0b4050"
+                name="Baie Serveur" abstractType="#f1727f09-604a-44b9-b6fc-7ae0f099bdd6"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="a8234168-f95e-47df-aa70-22618010f76f"
+                name="Eathernet 1" abstractType="#4779f55d-2bcc-40f3-b10d-e6674490ab2c"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="43824a69-faf1-49ef-adfc-6b0c01ae0f2a"
+                name="Eathernet 2" abstractType="#fcf7f89d-3c20-479d-891b-ea2ceacc29a6"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="ac85c136-0082-4e7c-81dc-0acd11c82dee"
+                name="Eathernet 3" abstractType="#6bcb13b6-ec4e-4ebd-bf67-f318b367ed35"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="3b7f2ea5-b066-4e6d-a74a-8710b17dc166"
+                name="Eathernet 4" abstractType="#5e4eca12-af28-4199-87d1-b8d408ac86ab"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="e34a8e7f-d8ad-4006-84eb-c35e956daf91"
+                name="Eathernet 5" abstractType="#7c02080c-86dc-4516-8c49-4a3d9340347a"/>
+            <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="c2a77f7c-4af4-4e7b-a156-ba12b6ab4993"
+                name="Eathernet 6" abstractType="#8ceb0ec3-6cdb-4018-9a4c-0f493fb0fef5"/>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="34c7641c-a434-4188-821b-a1696b68952b" name="Bureau Ambre" nature="BEHAVIOR">
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="68ea5fa2-8d31-4a9f-8253-218cfbba4afb" name="C 1" source="#be1e7c72-4af6-46b1-a200-8674b4c255b7"
+                  target="#be576683-e90a-47f5-873d-0b56312c0849" kind="FLOW"/>
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="076b4c5c-d2c1-49a6-9c14-8ff42698a389" name="C 2" source="#695b2377-23ef-4b44-8d17-ecb100d7390f"
+                  target="#fc121182-527e-4ae3-ab96-e2cef4345666" kind="FLOW"/>
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="bae9d314-d84d-44f3-ab1e-dba3387d6b6f" name="C 3" source="#0f8646bf-69d3-4d82-815d-219e69415ae2"
+                  target="#0a24598e-8fc2-4b14-8c2a-e9e25bfe7c6e" kind="FLOW"/>
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="1dd8ca57-dc09-4802-bfe7-9b116d4e9d28" name="C 4" source="#5c11e61a-5b36-455b-a5e7-1d5aeaf9ea08"
+                  target="#5008a2a4-e565-4eae-8b9f-12c359241f38" kind="FLOW"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="71054214-a114-4734-9d5d-058a158bcc8d"
+                  name="Laptop Joseph" abstractType="#aac0d983-a472-4789-b12a-a97b4ca9daf5"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="dd0caf90-d234-48b8-9d3d-8f18e4c05649"
+                  name="Laptop Stephane" abstractType="#eb95d114-a5bd-4296-946c-399e41bddd97"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="c87281f8-0fc2-4d68-aa87-c160495a1073"
+                  name="Copieur Nachuatec MP C2500" abstractType="#fb082e9f-8e91-46af-9679-14d0d806349c"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="3a27cbb8-a3a3-47ec-991f-bdc952f332b8"
+                  name="Ethernet 15" abstractType="#840747c8-075e-4986-970a-740df980454d"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="6e05f1cd-a075-4844-9b4a-9ab93208921d"
+                  name="Ethernet 14" abstractType="#5025b01d-d741-4ecd-9112-160987a15a4e"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="8b3c5e27-a842-4592-b859-33b125e739c4"
+                  name="Ethernet 16" abstractType="#33500f30-f42c-4b70-a849-64867f59472a"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="99096fb8-42a7-4557-ac96-419701e5dc1d"
+                  name="Telephone Joseph" abstractType="#a9384bb0-3883-484d-b4e9-9a5e477a87b3"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="7c645371-e9df-4e8c-9d2f-5fb7d3e0fba2"
+                  name="Dual screen Joseph" abstractType="#930b3d5e-423b-4430-9750-ce477db57b83"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="731f3316-eb48-4ea2-9c76-95077709f81b"
+                  name="Dual screen Stephane" abstractType="#5e935d60-f891-4dee-84b6-bce584d7a16c"/>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="aac0d983-a472-4789-b12a-a97b4ca9daf5" name="Laptop Joseph" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="0f8646bf-69d3-4d82-815d-219e69415ae2" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="eb95d114-a5bd-4296-946c-399e41bddd97" name="Laptop Stephane"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="5c11e61a-5b36-455b-a5e7-1d5aeaf9ea08" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="fb082e9f-8e91-46af-9679-14d0d806349c" summary="L3674201108"
+                  name="Copieur Nachuatec MP C2500" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="be576683-e90a-47f5-873d-0b56312c0849" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="840747c8-075e-4986-970a-740df980454d" name="Ethernet 15" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="6ac3f427-c63b-472a-a372-7f99a6f76e40" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="5025b01d-d741-4ecd-9112-160987a15a4e" name="Ethernet 14" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="fc121182-527e-4ae3-ab96-e2cef4345666" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="6ca689b2-13d2-4007-ac3f-95bb2c424f5d" name="CP 2" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="33500f30-f42c-4b70-a849-64867f59472a" name="Ethernet 16" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="be1e7c72-4af6-46b1-a200-8674b4c255b7" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="6808fffc-ed5d-4fbc-a366-bde0fe563d20" name="CP 2" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="a9384bb0-3883-484d-b4e9-9a5e477a87b3" name="Telephone Joseph"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="695b2377-23ef-4b44-8d17-ecb100d7390f" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="930b3d5e-423b-4430-9750-ce477db57b83" name="Dual screen Joseph"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="0a24598e-8fc2-4b14-8c2a-e9e25bfe7c6e" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="5e935d60-f891-4dee-84b6-bce584d7a16c" name="Dual screen Stephane"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="5008a2a4-e565-4eae-8b9f-12c359241f38" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="bf1bbebc-5bea-4eb2-b46b-3d3d0d2d9d70" name="Bureau Onyx" nature="BEHAVIOR">
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="e2d5378e-713e-4ac9-bc1e-b41822717127" name="C 1" source="#7a900b24-9659-4c72-85f9-92c83ce03da3"
+                  target="#f0bc5e97-0405-4127-8f6c-7fc43e8d4249" kind="FLOW"/>
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="252e4634-a13f-4a12-bd8c-15d4e07ab267" name="C 2" source="#a886985c-39f0-4b35-9bfd-16771ba73343"
+                  target="#1c6c5a95-f87f-47e5-8631-32061e426738" kind="FLOW"/>
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="7bd7e9ea-5fef-4437-a902-8713b042f75f" name="C 3" source="#8c1fb494-3699-4112-a680-c50cc2933b22"
+                  target="#9a67e6a1-d247-4842-9f1d-5acbc1cd27c9" kind="FLOW"/>
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="f41d2bc3-07eb-4036-821f-831e9df1f157" name="C 5" source="#40178dad-2af1-409a-9df9-f60224aaa424"
+                  target="#0d426001-f232-4701-b0ca-d7fc0fad145f" kind="FLOW"/>
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="dd2fc7eb-de48-4861-bb97-66bb52d6a345" name="C 6" source="#ed95d754-4ed6-47ec-9277-6483246b9448"
+                  target="#b8325452-bb47-46cc-82db-94079730550a" kind="FLOW"/>
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="84a8bfdb-b401-462b-b4eb-119e7ba68e7f" name="C 7" source="#17e00009-a9c1-4b2c-bec0-f36d78415628"
+                  target="#1ce94663-6425-4ea2-b54f-62de8207ba3a" kind="FLOW"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="aa386b1e-25a4-41b0-906a-52b0d25b680b"
+                  name="Laptop 1" abstractType="#dbce3324-6eae-40ca-b911-4c9913e609cb"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="2138fe89-b496-48ea-985a-95ba029e3e29"
+                  name="Dual screen Laptop 1" abstractType="#84db6e83-daa6-4377-8ed4-f9ecd76c8360"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="b5b9b2f6-c705-4901-ad06-a626b8f361dd"
+                  name="Laptop 2" abstractType="#fa9b2930-6657-41c7-b175-c2d3e726c5d0"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="3e10ec83-d84f-4b42-b82a-f65c637ec076"
+                  name="Dual screen Laptop 2" abstractType="#c583d3a2-2a92-4bc8-8e8c-848dcc86f7d7"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="b8c58ca3-b510-471f-973d-3cf9ea85efd5"
+                  name="Switch TP-LINK" abstractType="#55c35ce2-c821-4cde-b9dd-5baf7eda1dc0"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="7c277415-967a-4d19-bcc7-53ee2ec02171"
+                  name="Eathernet 9" abstractType="#7f1b8f5d-b0bb-4fa5-81f9-6e7f9b701a2a"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="9ba485f0-f397-47d8-8cbe-c4bd94fcab8e"
+                  name="Eathernet 10" abstractType="#c077859d-5d52-4d61-aca7-4c31d16bf7a6"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="1743c435-ca56-44a4-a932-176a3ffd1421"
+                  name="Copieur Epson XP 1500" abstractType="#52ee37ef-24d8-4180-8132-45c024eee29f"/>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="dbce3324-6eae-40ca-b911-4c9913e609cb" name="Laptop 1" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="7a900b24-9659-4c72-85f9-92c83ce03da3" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="ed95d754-4ed6-47ec-9277-6483246b9448" name="CP 2" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="84db6e83-daa6-4377-8ed4-f9ecd76c8360" name="Dual screen Laptop 1"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="f0bc5e97-0405-4127-8f6c-7fc43e8d4249" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="fa9b2930-6657-41c7-b175-c2d3e726c5d0" name="Laptop 2" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="a886985c-39f0-4b35-9bfd-16771ba73343" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="0d426001-f232-4701-b0ca-d7fc0fad145f" name="CP 2" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="c583d3a2-2a92-4bc8-8e8c-848dcc86f7d7" name="Dual screen Laptop 2"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="1c6c5a95-f87f-47e5-8631-32061e426738" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="55c35ce2-c821-4cde-b9dd-5baf7eda1dc0" summary="TL-SF 1005D"
+                  name="Switch TP-LINK" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="9a67e6a1-d247-4842-9f1d-5acbc1cd27c9" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="40178dad-2af1-409a-9df9-f60224aaa424" name="CP 3" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="b8325452-bb47-46cc-82db-94079730550a" name="CP 4" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="17e00009-a9c1-4b2c-bec0-f36d78415628" name="CP 5" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="7f1b8f5d-b0bb-4fa5-81f9-6e7f9b701a2a" name="Eathernet 9" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="2b7a7062-6e87-4812-b4b4-a6771b751fce" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="c077859d-5d52-4d61-aca7-4c31d16bf7a6" name="Eathernet 10" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="8c1fb494-3699-4112-a680-c50cc2933b22" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="95cca2c3-d6a0-498d-9d2a-7dd8548d1637" name="CP 2" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="52ee37ef-24d8-4180-8132-45c024eee29f" name="Copieur Epson XP 1500"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="1ce94663-6425-4ea2-b54f-62de8207ba3a" name="CP 2" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="585a3cc7-a977-4aa8-841e-7d8cd226ce74" name="Salle de reunion"
+                nature="BEHAVIOR">
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="9f50142e-4759-4219-8f8c-30eec4dc6cd5"
+                  name="TV" abstractType="#495252e9-3a09-442e-974a-cc2f9caafe66"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="32d442cb-0b24-4689-9236-d281dcafb29b"
+                  name="Eathernet 8" abstractType="#182f9eb1-aab4-4b9a-8905-cbe21489bbc8"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="43cf645f-cdcd-4820-83a8-d4c79b96c9b6"
+                  name="Eathernet 7" abstractType="#2bd8c78b-4ec5-49b0-9bcb-71c1dd8f5cd1"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="7a4d6dc8-7830-41b1-a7f4-f2fcd3ebbb96"
+                  name="Eathernet 4" abstractType="#1cb6c71c-b5f0-42d2-80a6-5e9bf67322ca"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="3714679e-2815-44c9-a954-bf03f6eafad8"
+                  name="Eathernet 18" abstractType="#be484030-3c9c-42fc-a8ce-871bd44ef2b8"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="d860a01f-8899-4e7e-8384-e4b012be2bc4"
+                  name="Eathernet 17" abstractType="#22f030a0-729c-4252-a354-bad3be2b582b"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="16caf410-ccf9-4847-93a3-f96f8b0231bf"
+                  name="Eathernet 19" abstractType="#04bb999f-6bde-4638-af37-37b7a10d108d"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="57305e26-a6bb-4ea7-a23d-8a961c6b7053"
+                  name="Eathernet 20" abstractType="#78a37c0a-bd82-4c7a-9aa4-28b56ff086f1"/>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="495252e9-3a09-442e-974a-cc2f9caafe66" name="TV" nature="BEHAVIOR"/>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="182f9eb1-aab4-4b9a-8905-cbe21489bbc8" name="Eathernet 8" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="642b8385-48a6-4e25-ae9b-e3e62e07f7d0" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="2bd8c78b-4ec5-49b0-9bcb-71c1dd8f5cd1" name="Eathernet 7" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="4f91aabf-71f3-4f36-b06a-e5025233f919" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="1cb6c71c-b5f0-42d2-80a6-5e9bf67322ca" name="Eathernet 4" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="16b4ea54-2695-4b41-9f7a-af7feb4df6ba" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="be484030-3c9c-42fc-a8ce-871bd44ef2b8" name="Eathernet 18" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="86859620-3e67-4bc5-9548-ecb676335c6d" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="22f030a0-729c-4252-a354-bad3be2b582b" name="Eathernet 17" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="46ea0ef5-5660-4222-846c-3ccd1ade9020" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="04bb999f-6bde-4638-af37-37b7a10d108d" name="Eathernet 19" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="0dc6298b-ae85-4144-b34c-21bc7fb2c22c" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="78a37c0a-bd82-4c7a-9aa4-28b56ff086f1" name="Eathernet 20" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="cf6e271a-234d-4c7c-b191-e91aac8ee822" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="84c7ae8f-3399-4041-bb28-334217c88ff8" name="Bureau Diamant" nature="BEHAVIOR">
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="1b709334-9022-4e40-abd5-1bddbee9f60d" name="C 1" source="#a5d4ed2b-0fc1-42cf-a69e-abdb006fd11e"
+                  target="#641d24d3-5d15-4f39-91ee-7050095b15f8" kind="FLOW"/>
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="b88776ee-23f0-4972-afed-b08a9d638752" name="C 2" source="#46f2884d-3992-4c3f-9e41-6ceb6cd080a2"
+                  target="#c012243c-c06d-44f0-ad7d-32d000b00e1a" kind="FLOW"/>
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="2ffa1377-2d24-4be4-8b18-d25f69f27d88" name="C 3" source="#d43e3542-9f97-4d6c-b568-2e401e267831"
+                  target="#59eb2d93-5dcb-409c-86a3-a777def4a9bc" kind="FLOW"/>
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="5b30d624-6735-4b2d-a9e7-30c53ec35fb4" name="C 4" source="#c7f17082-7020-4e3f-90ee-ee0b18e4e79a"
+                  target="#a36d5c40-d24e-4eaf-84a1-c72881ea355c" kind="FLOW"/>
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="05087299-c3bb-4651-9aff-ed8ece593884" name="C 5" source="#3dfd4b4c-b41f-4677-ac80-35664bc96f90"
+                  target="#8ab745c6-2ec1-4476-908f-ef2d12355c21" kind="FLOW"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="03324fd8-1d95-4ad9-ba06-fb823a5fe93e"
+                  name="Eathernet 12" abstractType="#7c0e36b3-8d81-4664-b40c-b9b23ee1a0e3"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="dda4c3e5-5f94-49be-870c-8b033a3369a7"
+                  name="Eathernet 13" abstractType="#d089fef3-82ff-46d5-9c09-2bb580376a42"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="bb2b5bb2-6402-4009-a747-62b2605aed36"
+                  name="WIFI Modem" abstractType="#d4e07fef-e268-4928-84d9-fef71010f169"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="549a66e7-f57a-45bb-970f-8e1e32157161"
+                  name="PC Catherine" abstractType="#e224788d-42b1-4ead-94bd-35311cd62bc7"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="5784e8a1-4bb9-4cb4-89d1-fb1696bf87e4"
+                  name="Dual screen Catherine" abstractType="#8191f1bf-41e1-4846-9086-27e5f95c7ce3"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="e5c2aafa-3589-4b8c-b45b-f3ccbd35faac"
+                  name="Main switch " abstractType="#723c80e1-3a62-4c37-920b-1b8a6d4e9fa2"/>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="7c0e36b3-8d81-4664-b40c-b9b23ee1a0e3" name="Eathernet 12" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="46f2884d-3992-4c3f-9e41-6ceb6cd080a2" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="d089fef3-82ff-46d5-9c09-2bb580376a42" name="Eathernet 13" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="c7f17082-7020-4e3f-90ee-ee0b18e4e79a" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="d4e07fef-e268-4928-84d9-fef71010f169" name="WIFI Modem" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="d43e3542-9f97-4d6c-b568-2e401e267831" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="e224788d-42b1-4ead-94bd-35311cd62bc7" name="PC Catherine" nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="a5d4ed2b-0fc1-42cf-a69e-abdb006fd11e" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="8ab745c6-2ec1-4476-908f-ef2d12355c21" name="CP 2" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="8191f1bf-41e1-4846-9086-27e5f95c7ce3" name="Dual screen Catherine"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="641d24d3-5d15-4f39-91ee-7050095b15f8" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="723c80e1-3a62-4c37-920b-1b8a6d4e9fa2" name="Main switch " nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="c012243c-c06d-44f0-ad7d-32d000b00e1a" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="59eb2d93-5dcb-409c-86a3-a777def4a9bc" name="CP 2" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="a36d5c40-d24e-4eaf-84a1-c72881ea355c" name="CP 3" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="21ff426a-1bcc-4524-a876-4d7bb1e0be4c" name="CP 4" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="e629a724-1b62-4ffa-934e-56d4f06110ea" name="CP 5" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="6b8f463e-7035-4b9b-8ffe-77c243373f98" name="CP 6" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="86676c83-a126-4014-bb44-1bf6d709862d" name="CP 7" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="ff90e147-1796-4f8d-8518-db25d559f116" name="CP 8" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="b763cd20-2b5d-48e4-a060-7b103ef67bd4" name="CP 9" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="c1d3b543-f3c4-4d49-867f-3ccf0af6263e" name="CP 10" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="fadcc554-835f-4bd6-bdca-92fa826552f2" name="CP 11" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="009d91b0-1749-47be-9248-df1f0f5a04ed" name="CP 12" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="d7893f81-9248-4f2a-bfd5-66d350ddabf0" name="CP 13" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="d8be059c-da4f-49e6-b2be-9d191222ab17" name="CP 14" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="5da5c85e-12ae-4de8-bb04-7bb202148ad2" name="CP 15" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="3dfd4b4c-b41f-4677-ac80-35664bc96f90" name="CP 16" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="e22a1904-e1a3-4a80-9269-491065a9f36a" name="CP 17" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="a8c4a11f-cfa5-4839-b871-87fa06d0613a" name="CP 18" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="3443b67d-74a3-423b-bb96-4e8940e22753" name="Bureau" nature="BEHAVIOR">
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="23996928-495e-42c0-91f5-530f7ce06532" name="C 1" source="#76e9511d-789b-4be8-b3f3-b54e6187e364"
+                  target="#47a61dd3-04fc-422c-b1df-9934e9a67252" kind="FLOW"/>
+              <ownedComponentExchanges xsi:type="org.polarsys.capella.core.data.fa:ComponentExchange"
+                  id="54ee74c2-843e-448a-b85e-4fb37d3c32eb" name="C 2" source="#536149ee-dfdd-4185-a2c2-5ad49f8b8289"
+                  target="#1a49e83b-1dec-4ec5-9d53-25cd2d00c130" kind="FLOW"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="c6877f82-874d-47a8-b256-2d59ba26b6f7"
+                  name="Imprimente 3D 1" abstractType="#77a52256-96f4-4dd1-a9a3-bee5cf993d3e"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="7d141a05-bc73-4b0c-b34b-23adcb8d8400"
+                  name="Imprimente 3D 2" abstractType="#feaa4bc6-aa58-4b74-8840-f10a30710b21"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="d4beeb57-fdc8-4315-b50a-4d0de6cf5db3"
+                  name="Laptop " abstractType="#999aaacc-b654-4c4c-82e5-9778a1f80b73"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="f29df0c7-5058-41ff-8669-138deb35370c"
+                  name="Serveur 1" abstractType="#43273e12-6697-4008-a28b-69f0d6ab363f"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="1cc89931-c8f1-4f57-8874-87633b70a95d"
+                  name="Serveure 2" abstractType="#5f35e4e1-7092-47f2-afe2-6504670e67b7"/>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="77a52256-96f4-4dd1-a9a3-bee5cf993d3e" name="Imprimente 3D 1"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="76e9511d-789b-4be8-b3f3-b54e6187e364" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="feaa4bc6-aa58-4b74-8840-f10a30710b21" name="Imprimente 3D 2"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="536149ee-dfdd-4185-a2c2-5ad49f8b8289" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="999aaacc-b654-4c4c-82e5-9778a1f80b73" name="Laptop " nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="47a61dd3-04fc-422c-b1df-9934e9a67252" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="1a49e83b-1dec-4ec5-9d53-25cd2d00c130" name="CP 2" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="43273e12-6697-4008-a28b-69f0d6ab363f" name="Serveur 1" nature="BEHAVIOR"/>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="5f35e4e1-7092-47f2-afe2-6504670e67b7" name="Serveure 2" nature="BEHAVIOR"/>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="f1727f09-604a-44b9-b6fc-7ae0f099bdd6" name="Baie Serveur" nature="BEHAVIOR">
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="d335213d-04c0-4545-9f16-9da4381d8abb"
+                  name="Patch Panel haut" abstractType="#194f1458-79bd-426e-9187-3411a8b5d9b4"/>
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.cs:Part" id="5e37c7d6-fecd-4418-9200-7a970b41e3fd"
+                  name="Patch Panel bas" abstractType="#6b2b4080-841a-4e03-bcf1-7294f2616308"/>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="194f1458-79bd-426e-9187-3411a8b5d9b4" name="Patch Panel haut"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="1b566b41-ab47-416a-a987-b78c4b65e5a1" name="CP 1" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="9778920e-3b10-4b66-8a56-5ce572571563" name="CP 2" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="b33ada66-b12c-4e88-b35a-e2f7d3fe8cc6" name="CP 3" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="58c711a0-ff86-4a62-a51b-3f21bc91f5d6" name="CP 4" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="c4d8a06f-21e9-46e2-a779-26fe4596188a" name="CP 5" orientation="OUT"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="333b3038-d7a4-4af0-a229-1014397a3611" name="CP 6" orientation="OUT"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+              <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                  id="6b2b4080-841a-4e03-bcf1-7294f2616308" name="Patch Panel bas"
+                  nature="BEHAVIOR">
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="898cafc6-9639-49a7-bc25-b75ceda66c26" name="CP 1" orientation="IN"
+                    kind="FLOW"/>
+                <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                    id="f5c9eac3-14c0-4e28-9bf5-5d328f240bc3" name="CP 2" orientation="IN"
+                    kind="FLOW"/>
+              </ownedPhysicalComponents>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="4779f55d-2bcc-40f3-b10d-e6674490ab2c" name="Eathernet 1" nature="BEHAVIOR">
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                  id="f049bf32-ef63-4939-80f1-58b242572ff0" name="CP 1" orientation="IN"
+                  kind="FLOW"/>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="fcf7f89d-3c20-479d-891b-ea2ceacc29a6" name="Eathernet 2" nature="BEHAVIOR">
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                  id="9707d793-4d06-4497-a4e4-a2cb7e66d327" name="CP 13" orientation="IN"
+                  kind="FLOW"/>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="6bcb13b6-ec4e-4ebd-bf67-f318b367ed35" name="Eathernet 3" nature="BEHAVIOR">
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                  id="c4b52335-18ca-4f25-8b82-fd588239c399" name="CP 1" orientation="IN"
+                  kind="FLOW"/>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="5e4eca12-af28-4199-87d1-b8d408ac86ab" name="Eathernet 4" nature="BEHAVIOR">
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                  id="46e867b9-7df1-42a5-8bb1-1968f559f887" name="CP 1" orientation="IN"
+                  kind="FLOW"/>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="7c02080c-86dc-4516-8c49-4a3d9340347a" name="Eathernet 5" nature="BEHAVIOR">
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                  id="46fa4270-e516-4496-aadc-f9c76fa9cf4c" name="CP 1" orientation="IN"
+                  kind="FLOW"/>
+            </ownedPhysicalComponents>
+            <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+                id="8ceb0ec3-6cdb-4018-9a4c-0f493fb0fef5" name="Eathernet 6" nature="BEHAVIOR">
+              <ownedFeatures xsi:type="org.polarsys.capella.core.data.fa:ComponentPort"
+                  id="a35da62d-4f58-4671-8934-df0d289eca19" name="CP 1" orientation="IN"
+                  kind="FLOW"/>
+            </ownedPhysicalComponents>
+          </ownedPhysicalComponents>
+          <ownedPhysicalComponents xsi:type="org.polarsys.capella.core.data.pa:PhysicalComponent"
+              id="40b5844f-1e56-49c8-9ed9-ffb2db5c1aef" name="Site de Brest" nature="BEHAVIOR"/>
+        </ownedPhysicalComponents>
+      </ownedPhysicalComponentPkg>
+      <ownedLogicalArchitectureRealizations xsi:type="org.polarsys.capella.core.data.pa:LogicalArchitectureRealization"
+          id="32d962db-e891-4a83-a0aa-f86808accaae" targetElement="#bbdcf3cc-15d6-4cca-b7d1-b169a17ebf17"
+          sourceElement="#594b1104-9e34-478b-9dfc-7f3dafdedef7"/>
+    </ownedArchitectures>
+    <ownedArchitectures xsi:type="org.polarsys.capella.core.data.epbs:EPBSArchitecture"
+        id="0abe5026-5987-4ddc-b55a-98db90457d28" name="EPBS Architecture">
+      <ownedAbstractCapabilityPkg xsi:type="org.polarsys.capella.core.data.la:CapabilityRealizationPkg"
+          id="3b2b1b5b-6a1c-432a-9e7a-e4b981a66ecc" name="Capabilities"/>
+      <ownedConfigurationItemPkg xsi:type="org.polarsys.capella.core.data.epbs:ConfigurationItemPkg"
+          id="e248ee63-bcd8-4a1a-8fd0-ba534f31999e" name="Structure">
+        <ownedParts xsi:type="org.polarsys.capella.core.data.cs:Part" id="d328127f-1f7d-482c-b7e5-5fb6d41b8fa1"
+            name="System" abstractType="#e0f1b9d4-295a-471c-aa2a-ef793ab1f218"/>
+        <ownedConfigurationItems xsi:type="org.polarsys.capella.core.data.epbs:ConfigurationItem"
+            id="e0f1b9d4-295a-471c-aa2a-ef793ab1f218" name="System" kind="SystemCI">
+          <ownedPhysicalArtifactRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArtifactRealization"
+              id="038516ef-6d47-467a-82c4-0cc37b3599af" targetElement="#b5cecc80-f0da-4953-946b-f7b4ccf8437c"
+              sourceElement="#e0f1b9d4-295a-471c-aa2a-ef793ab1f218"/>
+        </ownedConfigurationItems>
+      </ownedConfigurationItemPkg>
+      <ownedPhysicalArchitectureRealizations xsi:type="org.polarsys.capella.core.data.epbs:PhysicalArchitectureRealization"
+          id="ac825368-bc38-4404-8c91-7510ddb2c533" targetElement="#594b1104-9e34-478b-9dfc-7f3dafdedef7"
+          sourceElement="#0abe5026-5987-4ddc-b55a-98db90457d28"/>
+    </ownedArchitectures>
+  </ownedModelRoots>
+</org.polarsys.capella.core.data.capellamodeller:Project>
